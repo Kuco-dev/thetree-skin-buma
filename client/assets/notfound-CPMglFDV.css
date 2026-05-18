@@ -1,0 +1,17 @@
+span.log[data-v-e7128bc9]{color:gray}
+.wiki-article {
+	background-image: url(/jeoriga.png);
+	background-size: 500px;
+	background-repeat: no-repeat;
+	background-position-x: right;
+	position: relative;
+	isolation: isolate;
+}
+.wiki-article:after {
+    content: '';
+    position: absolute;
+    background: white;
+    z-index: -1;
+    inset: 0;
+    opacity: 0.4;
+}

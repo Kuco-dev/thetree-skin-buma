@@ -19,3 +19,4 @@ export default function (classes, mirror = false) {
         modified = unmodified.map(i => bulmaClassnames[i] || i);
     return modified;
 }
+
