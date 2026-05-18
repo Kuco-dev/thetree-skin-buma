@@ -1,1 +1,0 @@
-import{D as o}from"./diff-C7JfItRB.js";import{a as f,r,k as s,o as n}from"./index-uXuifK4u.js";const a={components:{Diff:o},data(){return this.$store.state.viewData}};function i(t,c,l,p,d,m){const e=r("Diff",!0);return n(),s(e,{title:`r${t.oldRev} vs r${t.rev}`,diffHtml:t.diff.diffHtml},null,8,["title","diffHtml"])}const $=f(a,[["render",i]]);export{$ as default};

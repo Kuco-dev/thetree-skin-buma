@@ -1,1 +1,0 @@
-import{a as c,c as e,F as s,f as o,o as a,b as n}from"./index-uXuifK4u.js";const r={},t={class:"loading-block"};function d(_,i){return a(),e("div",t,[(a(),e(s,null,o(12,l=>n("div")),64))])}const m=c(r,[["render",d],["__scopeId","data-v-a9d213ac"]]);export{m as L};

@@ -29,8 +29,8 @@
 .jump-buttons ul li {
     cursor: pointer;
     display: inline-block;
-    background: #956ab6;
-    border: 1px solid #6b4c83;
+    background: #00d1b2;
+    border: 1px solid #00c0a3;
     font-size: 30px;
     text-align: center;
     color: white;
@@ -39,7 +39,7 @@
 }
 
 .jump-buttons ul li:hover {
-    background: #6b4c83;
+    background: #00917b;
 }
 
 .jump-buttons ul li:first-child {

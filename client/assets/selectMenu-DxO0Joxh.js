@@ -1,1 +1,0 @@
-import{a as t,c,o as n,s}from"./index-uXuifK4u.js";const o={};function r(e,a){return n(),c("select",null,[s(e.$slots,"default",{},void 0,!0)])}const _=t(o,[["render",r],["__scopeId","data-v-1767636b"]]);export{_ as S};

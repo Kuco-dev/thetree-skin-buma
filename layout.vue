@@ -30,7 +30,6 @@
 <style>
 @import './css/bulma.min.css';
 @import './css/layout.min.css';
-@import './css/name-gradient.css';
 </style>
 
 <script>

@@ -31,38 +31,4 @@
 <script setup>
 import localDate from '~/components/localDate.vue';
 import bHeroBody from '../bulma/b-heroBody.vue';
-
-import { watch, onMounted } from 'vue'
-import { useStore } from 'vuex'
-
-const store = useStore()
-
-function updateJeorigaImage(viewName) {
-  const article = document.querySelector('.wiki-article')
-  const existing = document.querySelector('#jeoriga-watermark')
-
-  if (existing) existing.remove()
-
-  if (viewName === 'notfound' && article) {
-    const count = 2 // notfound 이미지 개수
-    const randomNum = Math.floor(Math.random() * count) + 1
-    const randomSrc = `/notfound${randomNum}.png`
-    const alertBox = article.querySelector('.thetree-alert')
-    article.insertAdjacentHTML(
-      'afterbegin',
-      `<img id="jeoriga-watermark"
-	    src="${randomSrc}"
-            style="width: 299px;opacity:0.4;right: 0px;padding-right:10px;margin-right:20px;z-index: -1;position: absolute;">`
-    )
-  }
-}
-
-onMounted(() => {
-  updateJeorigaImage(store.state.page.viewName)
-
-  watch(
-    () => store.state.page.viewName,
-    (newVal) => updateJeorigaImage(newVal)
-  )
-})
 </script>
