@@ -3,6 +3,9 @@
         <logo :is-navbar-active="isNavbarActive" :toggle-navbar-burger="toggleNavbarBurger" />
         <div :class="bulma({ 'navbar-menu': true, 'is-active': isNavbarActive })" id="mainNavbar" data-testid="main-navbar">
             <div :class="bulma('navbar-start')">
+                <a href="https://rank.kemonofantasy.world" target="_blank" rel="noopener noreferrer" :class="bulma('navbar-item')">
+                    <span :class="bulma('icon')"> <FontAwesomeIcon :icon="faTrophy" /> </span>&nbsp; 랭킹
+                </a>
                 <nuxtLink to="/RecentChanges" :class="bulma('navbar-item')">
                     <span :class="bulma('icon')"> <FontAwesomeIcon :icon="faBinoculars" /> </span>&nbsp; 최근 변경
                 </nuxtLink>
@@ -38,7 +41,7 @@ import loggedInUserMenu from './loggedInUserMenu.vue';
 import anonymousUserMenu from './anonymousUserMenu.vue';
 import fixedToolMenus from './fixedToolMenus';
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome';
-import { faBinoculars, faComments, faCogs } from '@fortawesome/free-solid-svg-icons';
+import { faBinoculars, faComments, faCogs, faTrophy } from '@fortawesome/free-solid-svg-icons';
 import { faHeart } from '@fortawesome/free-regular-svg-icons';
 
 let isNavbarActive = ref(false);
