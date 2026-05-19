@@ -1,6 +1,6 @@
 # theseed-skin-buma (`buma` branch)
 
-> 본 브랜치는 [theseed-skin-buma](https://github.com/LiteHell/theseed-skin-buma) 의 파생물(fork) 입니다.
+> 본 브랜치는 [thetree-skin-buma](https://github.com/wjdgustn/thetree-skin-buma) 의 파생물(fork) 입니다.
 > 원본은 **GPL-3.0-or-later** 라이선스로 공개되어 있으며, 본 파생본 또한 **동일한 GPL-3.0-or-later** 로 배포됩니다.
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
@@ -19,12 +19,14 @@
 
 | 항목 | 값 |
 |---|---|
-| 최초 원작자 | **LiteHell** — Copyright (C) 2017 LiteHell, and contributors |
+| 최초 원작자 | **LiteHell** — Copyright (C) 2017 LiteHell, and contributors (<https://github.com/LiteHell/theseed-skin-buma>) |
 | Vue.js 포팅 | **gdl-888** — <https://github.com/gdl-888> |
-| 원본 저장소 | <https://github.com/LiteHell/theseed-skin-buma> |
+| thetree 포팅 저자 | **wjdgustn** — <https://github.com/wjdgustn> |
+| Fork 원본 저장소 | <https://github.com/wjdgustn/thetree-skin-buma> |
+| 최초 원본 저장소 | <https://github.com/LiteHell/theseed-skin-buma> |
 | 사용 엔진 | [the tree](https://github.com/wjdgustn/thetree) |
 
-수정되지 않은 원본 코드는 위 원본 저장소에서 그대로 받을 수 있습니다.
+수정되지 않은 원본 코드는 위 Fork 원본 저장소 또는 최초 원본 저장소에서 그대로 받을 수 있습니다.
 
 ## Build
 
@@ -75,7 +77,7 @@ Copyright (C) 2017 LiteHell, and contributors
 
 ## 수정 사항 (Modifications, GPL-3.0 §5(b))
 
-원본 `LiteHell/theseed-skin-buma` 대비 본 브랜치에서 변경된 항목입니다.
+원본 `wjdgustn/thetree-skin-buma` 대비 본 브랜치에서 변경된 항목입니다.
 
 | 일자 | 파일 | 유형 | 요약 |
 |---|---|---|---|
@@ -99,7 +101,7 @@ Copyright (C) 2017 LiteHell, and contributors
 
 ## 원본과의 관계
 
-- 본 스킨은 `LiteHell/theseed-skin-buma` 를 기반으로 수정한 파생물입니다.
+- 본 스킨은 `wjdgustn/thetree-skin-buma` 를 fork하여 수정한 파생물입니다. 최초 원작자는 `LiteHell` 입니다.
 - 변경 사실/일자는 위 §"수정 사항" 표에 명시됩니다.
 - upstream 의 변경 사항을 가져올 때는 원본 저장소와 비교하여 merge 합니다.
 
@@ -111,13 +113,13 @@ PR 환영합니다. 라이선스 위반 의심 사항이나 GPL 관련 문의는
 
 ## Acknowledgements
 
-- **LiteHell** — theseed-skin-buma 의 최초 원작자 (Copyright (C) 2017 LiteHell).
+- **LiteHell** — theseed-skin-buma 의 최초 원작자 (Copyright (C) 2017 LiteHell). <https://github.com/LiteHell/theseed-skin-buma>
 - **gdl-888** — Vue.js 포팅 기여자.
-- **wjdgustn** — `the tree` 엔진의 저자.
+- **wjdgustn** — `thetree-skin-buma` (thetree 엔진 포팅) 및 `the tree` 엔진의 저자. <https://github.com/wjdgustn/thetree-skin-buma>
 
 ---
 
-> This branch is a fork of [theseed-skin-buma](https://github.com/LiteHell/theseed-skin-buma)
-> by **LiteHell**, distributed under **GPL-3.0-or-later**. Modifications and modification dates
+> This branch is a fork of [thetree-skin-buma](https://github.com/wjdgustn/thetree-skin-buma)
+> by **wjdgustn** (originally by **LiteHell**), distributed under **GPL-3.0-or-later**. Modifications and modification dates
 > are summarized in the *Modifications* section above, in accordance with GPL-3.0 §5(a)(b)(c).
 > Full license text: [`COPYING`](./COPYING) / <https://www.gnu.org/licenses/gpl-3.0.html>.
